@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "snaplib"
+version = "1.0.0"
+description = "本地加密快照库：内容分块去重、AEAD 加密、换钥与崩溃安全的离线版本仓库"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "snaplib" }]
+dependencies = []
+
+[project.scripts]
+snaplib = "snaplib.cli:main"
+
+[tool.setuptools]
+packages = ["snaplib"]
